@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data/services';
+const title = 'Residential Roof Repair Dublin OH | Leak Fixes & Storm Damage';
+const description = 'Professional residential roof repair in Dublin, OH. Leak repair, storm damage, flashing, gutters, and inspections. Call for prompt service.';
+const featured = services.slice(0, 6);
+const phone = '(614) 555-0174';
+const phoneLink = 'tel:+16145550174';
+---
+<BaseLayout title={title} description={description}>
+  <section class="hero">
+    <div class="container">
+      <h1>Residential Roof Repair in Dublin, OH</h1>
+      <p>Leak fixes, storm damage repair, flashing, and gutter work for Dublin-area homes. Clear estimates and careful craftsmanship.</p>
+      <div class="hero-actions">
+        <a href={phoneLink} class="btn btn-primary">Call {phone}</a>
+        <a href="/contact/" class="btn btn-outline">Request Inspection</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Roof Repair Services</h2>
+      <p class="section-subtitle">From active leaks to storm damage and routine maintenance.</p>
+      <div class="card-grid">
+        {featured.map((s) => (
+          <article class="card">
+            <h3><a href={`/services/${s.slug}/`}>{s.title}</a></h3>
+            <p>{s.shortDesc}</p>
+            <a href={`/services/${s.slug}/`} class="btn btn-outline" style="padding:0.5rem 1rem;font-size:0.9rem;">Learn more</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-center" style="margin-top:2rem;"><a href="/services/" class="btn btn-primary">View All Services</a></p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Homeowners Call Us</h2>
+      <p class="section-subtitle">Straightforward roof repair focused on stopping water and protecting your home.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><div class="icon" aria-hidden="true">🔍</div><h3>Thorough Inspection</h3><p>We find the source of leaks before recommending a fix.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🏠</div><h3>Local Service</h3><p>Serving Dublin, Powell, Worthington, and nearby Ohio communities.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🛠️</div><h3>Quality Repairs</h3><p>Matching materials and proper flashing for lasting results.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📋</div><h3>Clear Estimates</h3><p>Written pricing explained upfront so you know what to expect.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-subtitle">Feedback from homeowners we have helped with roof issues.</p>
+      <div class="review-grid">
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Found the leak source quickly and fixed the flashing at the chimney. No more ceiling stains after the next storm.”</blockquote><cite>— Homeowner in Dublin</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Honest about what needed repair versus what could wait. Fair price and clean work on our architectural shingles.”</blockquote><cite>— Resident in Powell</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Storm damage assessment was thorough and the repairs held up through the next heavy rain. Professional crew.”</blockquote><cite>— Customer in Worthington</cite></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Roof Leak or Storm Damage?</h2>
+        <p>Call for an inspection or send a message describing the issue. We will help you take the next step.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+          <a href={phoneLink} class="btn btn-primary" style="background:white;color:var(--color-secondary);">Call {phone}</a>
+          <a href="/contact/" class="btn btn-outline" style="border-color:white;color:white;">Contact Form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About Us | Residential Roof Repair Dublin OH';
+const description = 'Learn about our local Dublin roof repair team. We focus on thorough inspection, quality repairs, and clear communication.';
+const phone = '(614) 555-0174';
+const phoneLink = 'tel:+16145550174';
+---
+<BaseLayout title={title} description={description}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+    <h1>About Residential Roof Repair Dublin OH</h1>
+    <p>Local roof repair built on careful inspection and lasting workmanship.</p>
+  </div></section>
+  <section class="section"><div class="container" style="max-width:800px;">
+    <p>Residential Roof Repair Dublin OH helps homeowners keep roofs weather-tight with leak repair, storm damage service, flashing restoration, and gutter work. We serve Dublin, Powell, Worthington, and surrounding Ohio communities.</p>
+    <p>Our approach is straightforward: inspect carefully, explain the problem and options, and complete repairs with materials and methods suited to the roof. Whether you need a small leak fixed or a storm damage assessment, we aim to make the process clear and respectful of your home.</p>
+    <h2>What Guides Our Work</h2>
+    <ul>
+      <li><strong>Inspection first</strong> — Find the true source before recommending a fix.</li>
+      <li><strong>Right-sized repairs</strong> — Match the scope to the problem and the roof’s condition.</li>
+      <li><strong>Clear communication</strong> — You understand the findings, options, and cost.</li>
+      <li><strong>Local focus</strong> — We serve Dublin and nearby Ohio communities.</li>
+    </ul>
+    <h2>Service Area</h2>
+    <p>We serve Dublin, Powell, Worthington, Hilliard, Upper Arlington, Westerville, Delaware, northwest Columbus, and nearby communities. If you are unsure whether we cover your address, <a href="/contact/">contact us</a>.</p>
+    <p><a href={phoneLink} class="btn btn-primary">Call {phone}</a> <a href="/contact/" class="btn btn-outline" style="margin-left:0.75rem;">Send a Message</a></p>
+  </div></section>
+</BaseLayout>
